@@ -4,10 +4,7 @@
 
 ## Checks
 
-- [ ] `npm run build`
-- [ ] `npx tsc --noEmit`
-- [ ] `npm test`
-- [ ] `npm run qa`
+- [ ] `./scripts/check.sh`
 - [ ] Tested `.zip`
 
 ## Security
