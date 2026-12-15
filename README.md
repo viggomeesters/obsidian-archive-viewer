@@ -92,18 +92,18 @@ Use the toolbar to filter paths or extensions and refresh metadata after file ch
 ## Development
 
 ```bash
-npm install
-npm run build
-npx tsc --noEmit
-npm test
+npm ci
+./scripts/check.sh
 ```
+
+`./scripts/check.sh` is the single local check (build, tests, lint, type check, fixture QA); see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 The fixture set covers simple ZIPs, nested folders, path traversal entries, many-file archives, large-size metadata, and malformed input.
 
 ## Release process
 
 1. Update `manifest.json`, `package.json`, and `versions.json`.
-2. Run `npm install`, `npm run build`, `npx tsc --noEmit`, and `npm test`.
+2. Run `./scripts/check.sh`.
 3. Create a GitHub release whose tag exactly matches `manifest.json.version`.
 4. Attach `main.js`, `manifest.json`, and `styles.css` as release assets.
 
